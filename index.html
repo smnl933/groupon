@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>groupon</title>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <img src="a8340382b9.png" class="header-img">
+            <div class="overlay">
+                <a href="Telecharger l'appli groupon" style="color: white; text-decoration: none;  font-size: 12px;">Telecharger l'appli groupon</a>
+                <a href="Ma liste de Favoris" style="color: white; text-decoration: none;  font-size: 12px;">Ma liste de Favoris</a>
+                <a href="Vendre sur groupon" style="color: white; text-decoration: none; font-size: 12px;">Vendre sur groupon</a>
+                <a href="Aide" style="color: white; text-decoration: none; font-size: 12px;">aide</a>
+                <a href="Inscription" style="color: white; text-decoration: none; font-size: 12px;">Inscription</a>
+                <span style="flex-basis: 100%;"></span>
+                <div class="logo">Groupon</div>
+                <div id="categorieContainer"></div>
+                <label for="site-search"></label>
+                <input type="text" placeholder="Recherche..">
+                <button>Recherche</button>
+
+                <button onclick="getLocation()">Localisation</button>
+                <a href="panier.svg" style="color: white; text-decoration: none; font-size: 12px;"><img src="panier.svg" width="24" height="24"></a>
+                <a href="1096279.svg" style="color: white; text-decoration: none; font-size: 12px;"><img src="1096279.svg" width="24" height="24"></a>
+
+                <p id="demo"></p>
+
+                <script>
+                      var x = document.getElementById("demo");
+                      function getLocation() {
+                      if (navigator.geolocation) {
+                      navigator.geolocation.getCurrentPosition(showPosition);
+                      } else {
+                      x.innerHTML = "Геолокація не підтримується цим браузером.";
+                       }
+                     }
+                      function showPosition(position) {
+                      x.innerHTML = "Latitude: " + position.coords.latitude +
+                      "<br>Longitude: " + position.coords.longitude;
+                    }
+               
+                </script>
+             
+              <button type="button" name="Se connecter">Se connecter</button>
+            </div>
+        </nav>
+    </header>
+<main>
+<div id="iam-messages" class="promo" data-bhw="SiteAnnouncement" data-bhw-path="SiteAnnouncement"><div id="message-393123" data-bhc="announcement:393123" class="iam-banner" data-bhd="{&quot;id&quot;:393123,&quot;context&quot;:&quot;featured&quot;,&quot;target&quot;:&quot;landing/sale&quot;,&quot;location&quot;:&quot;TopBanner&quot;,&quot;startAt&quot;:&quot;2025-12-08T23:00:00Z&quot;,&quot;endAt&quot;:&quot;2025-12-10T22:59:00Z&quot;,&quot;targetPages&quot;:[&quot;homepage&quot;],&quot;messageUuid&quot;:&quot;bb5c2e04-5daf-4f67-9dcb-70282e21636b&quot;,&quot;state&quot;:&quot;viewed&quot;,&quot;message&quot;:&quot;&lt;img src=\&quot;https://img.grouponcdn.com/message-service/3ZhuSbxLntEPPzGnPHsanz8FUnVx/3Z-1056x100\&quot; alt=\&quot;Jusqu&amp;rsquo;&amp;agrave; 20 % de remise sur le local et le voyage ! Code: PROMO\&quot;/&gt;&quot;,&quot;displayPlacement&quot;:&quot;HOMEBANNER&quot;}" data-bhc-type-count="1" data-bhc-path="SiteAnnouncement|announcement:393123"><div id="iam-head"><span id="site-announcement-close" data-bhw="site-announcement-close" data-bhc="announcement-close:393123" data-bannerid="393123" class="hide-link" role="button" tabindex="0" data-bhc-type-count="1" data-bhw-path="SiteAnnouncement|announcement:393123|site-announcement-close" data-bhc-path="SiteAnnouncement|announcement:393123|site-announcement-close|announcement-close:393123"><span class="ax-hidden"></span></span></div><div id="iam-msg" class="iam-msg"><a href="/landing/sale"><img style="min-height:100px" src="https://img.grouponcdn.com/message-service/3ZhuSbxLntEPPzGnPHsanz8FUnVx/3Z-1056x100.webp" alt="Jusqu’à 20 % de remise sur le local et le voyage ! Code: PROMO"></a></div></div></div>
+<div class="parent">
+<div>
+   <img src="ps5.jpg" width="340" height="240"></a>
+   <p><s>799,00$ </p></s>798,00$
+   <li>Nouvelle ps5 Exclu mondiale</li>
+</div>
+
+<div>
+    <img src="connected-watch.webp" width="340" height="240"></a>
+    <p><s>350,00$ </p></s>199,99$
+    <li>Montre connectée X2000</li>
+</div>
+
+<div>
+    <img src="nokia.webp" width="340" height="240"></a>
+    <p><s>144,00$ </p></s>77,99$
+    <li>faite vite sa part comme des petits-pain!!!</li>
+</div>
+
+</div>
+
+<div class="parent">
+<div>
+   <img src="iphone.jpg" width="340" height="240"></a>
+   <p><s>2450,00$ </p></s>1899,99$
+   <li>Iphone 17 nouvelle generation</li>
+</div>
+
+<div>
+   <img src="casque-audio-crabe.jpg" width="340" height="240"></a>
+   <p><s>116,00$ </p></s>26,99$
+   <li>casque audio bluetooth</li>
+</div>
+
+<div>
+   <img src="laptop.png" width="340" height="240"></a>
+   <p><s>1160,00$ </p></s>260,99$
+   <li>ordinateur portable gameur</li>
+</div>
+</div>
+
+
+<div class="parent">
+<div>
+   <img src="machine-a-laver.jpg" width="340" height="240"></a>
+   <p><s>450,00$ </p></s>199,99$
+   <li>Machine a laver</li>
+</div>
+
+<div>
+   <img src="Galaxy-Z-Fold2-KV.jpg" width="340" height="240"></a>
+   <p class="vert"><s>11116,00$ </p></s>6,99$
+   <li>AI GALAXY</li>
+</div>
+
+<div>
+   <img src="laptop.png" width="340" height="240"></a>
+   <p><s>1160,00$ </p></s>260,99$
+   <li>ordinateur portable gameur</li>
+</div>
+
+</div>
+</main>
+
+<footer>
+    <nav class="container">
+            <img src="a8340382b9.png" class="footer-img">
+        <div class="overlay">
+            <p style="text-align: center;">&copy; 2024 Groupon. Tous droits réservés.</p>
+        </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
